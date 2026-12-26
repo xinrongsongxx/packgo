@@ -405,6 +405,89 @@
       background: none; color: var(--sky); font-size: 15px; font-weight: 700; font-family: inherit; cursor: pointer;
     }
     .cat-card .add-row { padding: 8px 0 12px; }
+
+    /* ===== Home header + menu ===== */
+    .home-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+    .home-head h1 { margin-bottom: 0; }
+    .icon-btn {
+      width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; border: 1px solid var(--glass-border);
+      background: var(--glass); box-shadow: var(--shadow); color: var(--ink);
+      font-size: 20px; font-weight: 700; font-family: inherit; line-height: 1; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .icon-btn:active { transform: scale(0.95); }
+    .menu-list { display: flex; flex-direction: column; margin-top: 6px; }
+    .menu-row {
+      display: flex; align-items: center; gap: 14px; width: 100%; min-height: 56px; padding: 10px 4px;
+      background: none; border: none; border-bottom: 1px solid var(--line); text-align: left;
+      font: inherit; font-size: 16px; font-weight: 600; color: var(--ink); cursor: pointer;
+    }
+    .menu-row:last-child { border-bottom: none; }
+    .menu-row .m-ico { width: 36px; height: 36px; border-radius: 12px; background: var(--sky-soft); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+    .menu-row small { display: block; font-size: 13px; font-weight: 500; color: var(--muted); margin-top: 2px; }
+    .menu-foot { text-align: center; font-size: 13px; color: var(--faint); margin-top: 10px; }
+
+    /* ===== Walkthrough (first launch, or "How PackGo works") ===== */
+    .tour { position: fixed; inset: 0; z-index: 40; background: var(--bg); display: flex; flex-direction: column; overflow: hidden;
+      padding: calc(16px + env(safe-area-inset-top, 0px)) 0 calc(20px + env(safe-area-inset-bottom, 0px)); }
+    .tour[hidden] { display: none; }
+    .tour::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+      background: radial-gradient(circle at 15% 10%, rgba(159,216,207,0.8), transparent 45%),
+                  radial-gradient(circle at 90% 35%, rgba(46,125,181,0.25), transparent 45%),
+                  radial-gradient(circle at 80% 95%, rgba(159,216,207,0.6), transparent 45%); }
+    .tour-top { display: flex; justify-content: flex-end; padding: 0 16px; min-height: 44px; }
+    .tour-track { flex: 1; display: flex; transition: transform 0.45s cubic-bezier(.2,.8,.2,1); touch-action: pan-y; }
+    .tour-slide { flex: 0 0 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 28px; text-align: center; }
+    .tour-art { width: 100%; max-width: 300px; height: 260px; position: relative; margin-bottom: 28px; }
+    .tour-slide h2 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 10px; }
+    .tour-slide p { font-size: 16px; line-height: 1.5; color: var(--muted); max-width: 340px; }
+    .tour-dots { display: flex; justify-content: center; gap: 8px; margin: 18px 0 20px; }
+    .tour-dots span { width: 8px; height: 8px; border-radius: 999px; background: rgba(15,34,51,0.18); transition: all 0.3s; }
+    .tour-dots span.on { width: 26px; background: var(--sky); }
+    .tour-bottom { padding: 0 20px; width: 100%; max-width: 480px; margin: 0 auto; }
+    .tour-bottom .gen-btn { margin-top: 0; }
+
+    /* art pieces */
+    .art-card { position: absolute; left: 50%; transform: translateX(-50%); width: 240px; border-radius: 24px; padding: 16px;
+      background: var(--glass-strong); border: 1px solid var(--glass-border); box-shadow: 0 16px 40px rgba(15,34,51,0.12); text-align: left; }
+    .art-big { font-size: 88px; line-height: 1; position: absolute; left: 50%; top: 40px; transform: translateX(-50%); }
+    .art-chip { position: absolute; padding: 9px 14px; border-radius: 999px; background: #fff; box-shadow: 0 8px 20px rgba(15,34,51,0.1);
+      font-size: 14px; font-weight: 700; color: var(--ink); white-space: nowrap; opacity: 0; }
+    .art-row { display: flex; align-items: center; gap: 10px; padding: 9px 0; font-size: 15px; font-weight: 600; color: var(--ink); border-bottom: 1px solid var(--line); }
+    .art-row:last-child { border-bottom: none; }
+    .art-check { width: 24px; height: 24px; border-radius: 50%; border: 2px solid rgba(15,34,51,0.2); flex-shrink: 0; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 14px; }
+    .art-title { font-size: 13px; font-weight: 800; color: var(--sky); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 4px; }
+    .art-weather { display: flex; justify-content: space-between; gap: 8px; }
+    .art-day { flex: 1; text-align: center; padding: 10px 0; border-radius: 16px; background: var(--sky-soft); font-size: 13px; font-weight: 700; color: var(--muted); opacity: 0; }
+    .art-day b { display: block; font-size: 26px; margin: 4px 0; }
+    .art-lock { font-size: 64px; position: absolute; left: 50%; top: 30px; transform: translateX(-50%); }
+    .art-bell { font-size: 44px; position: absolute; right: 26px; top: 12px; transform-origin: 50% 10%; }
+
+    .tour-slide.active .art-big   { animation: popIn 0.6s cubic-bezier(.2,1.4,.4,1) both, floaty 3.2s ease-in-out 0.6s infinite; }
+    .tour-slide.active .art-chip  { animation: chipIn 0.5s ease both; }
+    .tour-slide.active .art-chip:nth-of-type(2) { animation-delay: 0.25s; }
+    .tour-slide.active .art-chip:nth-of-type(3) { animation-delay: 0.45s; }
+    .tour-slide.active .art-chip:nth-of-type(4) { animation-delay: 0.65s; }
+    .tour-slide.active .art-day   { animation: chipIn 0.45s ease both; }
+    .tour-slide.active .art-day:nth-child(2) { animation-delay: 0.2s; }
+    .tour-slide.active .art-day:nth-child(3) { animation-delay: 0.4s; }
+    .tour-slide.active .art-card  { animation: cardUp 0.55s cubic-bezier(.2,.8,.2,1) both; }
+    .tour-slide.active .art-check { animation: tick 0.35s ease both; }
+    .tour-slide.active .art-row:nth-child(2) .art-check { animation-delay: 0.7s; }
+    .tour-slide.active .art-row:nth-child(3) .art-check { animation-delay: 1.2s; }
+    .tour-slide.active .art-row:nth-child(4) .art-check { animation-delay: 1.7s; }
+    .tour-slide.active .art-lock  { animation: popIn 0.6s cubic-bezier(.2,1.4,.4,1) both; }
+    .tour-slide.active .art-bell  { animation: ring 1.2s ease 0.5s 2; }
+    @keyframes popIn  { from { opacity: 0; transform: translateX(-50%) scale(0.4); } to { opacity: 1; transform: translateX(-50%) scale(1); } }
+    @keyframes floaty { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(-10px); } }
+    @keyframes chipIn { from { opacity: 0; transform: translateY(14px) scale(0.9); } to { opacity: 1; transform: none; } }
+    @keyframes cardUp { from { opacity: 0; transform: translateX(-50%) translateY(30px); } to { opacity: 1; transform: translateX(-50%); } }
+    @keyframes tick   { to { background: var(--sky); border-color: var(--sky); } }
+    @keyframes ring   { 0%,100% { transform: rotate(0); } 20% { transform: rotate(18deg); } 40% { transform: rotate(-14deg); } 60% { transform: rotate(8deg); } 80% { transform: rotate(-4deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .tour-track { transition: none; }
+      .tour-slide.active * { animation-duration: 0.01s !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; }
+    }
   </style>
 </head>
 <body>
@@ -417,7 +500,7 @@
    <!-- ===== STEP 1: Trip details ===== -->
    <!-- ===== HOME: My Trips ===== -->
    <section class="step" id="home" hidden>
-    <h1>🧳 My Trips</h1>
+    <div class="home-head"><h1>🧳 My Trips</h1><button class="icon-btn" id="menuBtn" aria-label="Menu">⋯</button></div>
     <div id="tripList"></div>
     <div class="bar-spacer"></div>
     <div class="bottom-bar"><div class="bottom-inner">
@@ -547,6 +630,79 @@
    </section>
   </div>
   <div class="toast" id="toast" hidden></div>
+
+  <!-- Menu: rate, feedback, walkthrough, privacy -->
+  <div class="sheet-backdrop" id="menuSheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="menuTitle">
+      <div class="sheet-head"><b id="menuTitle">PackGo</b><button class="text-btn" id="menuClose">Close</button></div>
+      <div class="menu-list">
+        <button class="menu-row" data-menu="rate"><span class="m-ico">⭐</span><span>Rate PackGo<small>A quick rating helps other travellers find it</small></span></button>
+        <button class="menu-row" data-menu="feedback"><span class="m-ico">💬</span><span>Send feedback<small>Ideas, bugs or something you'd like to see</small></span></button>
+        <button class="menu-row" data-menu="tour"><span class="m-ico">✨</span><span>How PackGo works<small>Watch the short intro again</small></span></button>
+        <button class="menu-row" data-menu="privacy"><span class="m-ico">🔒</span><span>Privacy<small>No account, no ads, no tracking</small></span></button>
+      </div>
+      <div class="menu-foot">Your trips stay on your phone.</div>
+    </div>
+  </div>
+
+  <!-- Walkthrough -->
+  <div class="tour" id="tour" hidden role="dialog" aria-modal="true" aria-label="How PackGo works">
+    <div class="tour-top"><button class="text-btn" id="tourSkip">Skip</button></div>
+    <div class="tour-track" id="tourTrack">
+      <div class="tour-slide">
+        <div class="tour-art">
+          <div class="art-big">🧳</div>
+          <span class="art-chip" style="left:4%;top:24px">👕 Clothes</span>
+          <span class="art-chip" style="right:2%;top:70px">🔌 Charger</span>
+          <span class="art-chip" style="left:10%;top:170px">🛂 Passport</span>
+          <span class="art-chip" style="right:8%;top:200px">🪥 Toothbrush</span>
+        </div>
+        <h2>Pack without the stress</h2>
+        <p>PackGo writes your packing list for you, so you never start from a blank page or wonder what you forgot.</p>
+      </div>
+      <div class="tour-slide">
+        <div class="tour-art">
+          <div class="art-card" style="top:20px">
+            <div class="art-title">Lisbon · 3 days</div>
+            <div class="art-weather">
+              <div class="art-day">Fri<b>☀️</b>24°</div>
+              <div class="art-day">Sat<b>🌧️</b>17°</div>
+              <div class="art-day">Sun<b>⛅</b>20°</div>
+            </div>
+          </div>
+          <span class="art-chip" style="left:8%;top:185px">☂️ Umbrella added</span>
+          <span class="art-chip" style="right:6%;top:215px">🩴 Sandals</span>
+        </div>
+        <h2>It knows your trip</h2>
+        <p>Tell it where you're going, when, and who's coming. PackGo checks the real weather and picks the right items and amounts.</p>
+      </div>
+      <div class="tour-slide">
+        <div class="tour-art">
+          <div class="art-card" style="top:10px">
+            <div class="art-title">👕 Clothes · 1 of 6</div>
+            <div class="art-row"><span class="art-check">✓</span>T-shirts ×3</div>
+            <div class="art-row"><span class="art-check">✓</span>Light jacket</div>
+            <div class="art-row"><span class="art-check">✓</span>Sleepwear</div>
+          </div>
+        </div>
+        <h2>One category at a time</h2>
+        <p>Focus mode shows one small list at a time, so it never feels like too much. Tick, tick, done. Swipe right on things you often forget.</p>
+      </div>
+      <div class="tour-slide">
+        <div class="tour-art">
+          <div class="art-lock">🔒</div>
+          <div class="art-bell">🔔</div>
+          <span class="art-chip" style="left:6%;top:160px">No account</span>
+          <span class="art-chip" style="right:6%;top:160px">No ads</span>
+          <span class="art-chip" style="left:50%;top:212px;margin-left:-62px">No tracking</span>
+        </div>
+        <h2>Reminders, and it's private</h2>
+        <p>Get a gentle nudge before you leave. Your trips stay on your phone. Nothing is sent to us, ever.</p>
+      </div>
+    </div>
+    <div class="tour-dots" id="tourDots"></div>
+    <div class="tour-bottom"><button class="gen-btn" id="tourNext">Next</button></div>
+  </div>
 
   <!-- Date range picker: tap departure, tap return, done -->
   <div class="sheet-backdrop" id="calSheet" hidden>
@@ -861,9 +1017,9 @@
     }
 
     let toastTimer, toastUndo = null;
-    function toast(msg, undo, ms) {
+    function toast(msg, undo, ms, label) {
       const el = document.getElementById('toast');
-      el.innerHTML = `<span>${escapeHtml(msg)}</span>${undo ? '<button class="toast-undo" id="toastUndo">Undo</button>' : ''}`;
+      el.innerHTML = `<span>${escapeHtml(msg)}</span>${undo ? `<button class="toast-undo" id="toastUndo">${label || 'Undo'}</button>` : ''}`;
       toastUndo = undo || null;
       el.hidden = false;
       clearTimeout(toastTimer);
@@ -1346,6 +1502,7 @@
           }
           html += `<button class="skip-link" id="focusModeBtn">← Back to one category at a time</button>`;
         } else if (idx < 0) {
+          if (allDone) maybeAskRating();
           html += `
             <div class="done-state">
               <div class="done-emoji">🎉</div>
@@ -2244,6 +2401,86 @@
       if (id && findTrip(id)) openTrip(id);
     });
 
+
+    // ================================================================
+    // 10b. WALKTHROUGH + MENU (rate, feedback, privacy)
+    // ================================================================
+    const PLAY_URL    = 'https://play.google.com/store/apps/details?id=com.songxinrong.packgo';
+    const PRIVACY_URL = 'https://xinrongsongxx.github.io/packgo/privacy.html';
+    const FEEDBACK_URL = 'mailto:crystal0sxr@gmail.com?subject=' + encodeURIComponent('PackGo feedback');
+    // In the Android app, leaving the page hands the link to the Play Store / mail app / browser
+    function openExternal(url) {
+      if (nativePlugins() || url.startsWith('mailto:')) location.href = url;
+      else window.open(url, '_blank', 'noopener');
+    }
+
+    const tourEl = document.getElementById('tour');
+    const tourTrack = document.getElementById('tourTrack');
+    const tourSlides = [...tourTrack.children];
+    const tourDots = document.getElementById('tourDots');
+    const tourNext = document.getElementById('tourNext');
+    let tourIdx = 0;
+    tourDots.innerHTML = tourSlides.map(() => '<span></span>').join('');
+
+    function tourGo(i) {
+      tourIdx = Math.max(0, Math.min(tourSlides.length - 1, i));
+      tourTrack.style.transform = `translateX(${-100 * tourIdx}%)`;
+      tourSlides.forEach((el, k) => {
+        // re-adding "active" restarts the slide's animation
+        el.classList.remove('active');
+        if (k === tourIdx) { void el.offsetWidth; el.classList.add('active'); }
+        el.setAttribute('aria-hidden', k !== tourIdx);
+      });
+      [...tourDots.children].forEach((d, k) => d.classList.toggle('on', k === tourIdx));
+      tourNext.textContent = tourIdx === tourSlides.length - 1 ? "Let's pack" : 'Next';
+    }
+    function openTour() { tourEl.hidden = false; tourGo(0); }
+    function closeTour() {
+      tourEl.hidden = true;
+      storage.setItem('tour_done', '1');
+    }
+    tourNext.addEventListener('click', () => {
+      haptic();
+      if (tourIdx < tourSlides.length - 1) tourGo(tourIdx + 1); else closeTour();
+    });
+    document.getElementById('tourSkip').addEventListener('click', closeTour);
+    let tourX = null;
+    tourTrack.addEventListener('touchstart', e => { tourX = e.touches[0].clientX; }, { passive: true });
+    tourTrack.addEventListener('touchend', e => {
+      if (tourX == null) return;
+      const dx = e.changedTouches[0].clientX - tourX; tourX = null;
+      if (Math.abs(dx) > 50) tourGo(tourIdx + (dx < 0 ? 1 : -1));
+    });
+    document.addEventListener('keydown', e => {
+      if (tourEl.hidden) return;
+      if (e.key === 'ArrowRight') tourGo(tourIdx + 1);
+      if (e.key === 'ArrowLeft')  tourGo(tourIdx - 1);
+      if (e.key === 'Escape')     closeTour();
+    });
+
+    const menuSheet = document.getElementById('menuSheet');
+    const closeMenu = () => { menuSheet.hidden = true; };
+    document.getElementById('menuBtn').addEventListener('click', () => { menuSheet.hidden = false; });
+    document.getElementById('menuClose').addEventListener('click', closeMenu);
+    menuSheet.addEventListener('click', e => {
+      if (e.target === menuSheet) return closeMenu();
+      const row = e.target.closest('[data-menu]');
+      if (!row) return;
+      closeMenu();
+      const what = row.dataset.menu;
+      if (what === 'rate')     openExternal(PLAY_URL);
+      if (what === 'feedback') openExternal(FEEDBACK_URL);
+      if (what === 'privacy')  openExternal(PRIVACY_URL);
+      if (what === 'tour')     openTour();
+    });
+
+    // After a trip is fully packed (a good moment), ask once for a rating — politely, never again after that
+    function maybeAskRating() {
+      if (storage.getItem('rate_asked') || !nativePlugins()) return;
+      storage.setItem('rate_asked', '1');
+      setTimeout(() => toast('All packed! Enjoying PackGo?', () => openExternal(PLAY_URL), 6000, 'Rate'), 900);
+    }
+
     // ================================================================
     // 11. INIT — open the trip you were packing, otherwise My Trips
     // ================================================================
@@ -2252,6 +2489,7 @@
       // Reminders need the Android app; in the browser version, don't offer them
       if (!nativePlugins()) document.getElementById('remindField').hidden = true;
       show('home');
+      if (!storage.getItem('tour_done')) { openTour(); return; }
       const last = findTrip(storage.getItem('last_trip'));
       // 上次的行程还没结束 → 直接回到清单. Deferred until after the load event:
       // a hash change during "load" replaces the history entry, so Back would have no My Trips to return to.

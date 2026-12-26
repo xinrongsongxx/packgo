@@ -6,38 +6,49 @@ Copy each block into Play Console → Grow → Store presence → Main store lis
 PackGo: Packing List & Weather
 
 ## Short description (max 80)
-Smart packing lists from your trip and the weather. Pack one category at a time.
+Packing list & travel checklist from your trip and the weather. Stress-free.
 
 ## Full description (max 4000)
-Packing shouldn't be stressful. PackGo builds your packing list from who's going, where you're headed, when, and what the weather will be like. Then it helps you pack calmly, one category at a time.
+Never forget your charger, passport or umbrella again. PackGo is a smart packing list app that builds your travel checklist for you from where you're going, when, who's coming and what the weather will be like. Then it helps you pack calmly, one category at a time.
 
-★ A LIST THAT KNOWS YOUR TRIP
-Tell PackGo who's travelling (adults, kids, babies), where you're going and the kind of trip: beach, city, hiking, snow or work. It picks the right items and the right amounts for how long you're away.
+Whether it's a beach holiday, a city break, a hiking trip, a ski week or a business trip, PackGo knows what to put in your suitcase.
 
-★ REAL WEATHER, ANY CITY
-Search any city in the world. PackGo checks the live forecast, and for trips further ahead it uses last year's weather on the same dates. Rain on Thursday? The umbrella is already on your list.
+★ A PACKING LIST THAT KNOWS YOUR TRIP
+• Pick your destination, dates and travellers (adults, kids, babies)
+• Choose the trip type: beach, city, hiking, snow or work
+• Get the right items and the right amounts for how long you're away
+• No more starting from a blank page or copying old lists
 
-★ ONE CATEGORY AT A TIME
-Focus mode shows just one category at a time, so a long list never feels overwhelming. Tick items off, use Select all, or skip and come back later.
+★ REAL WEATHER FOR ANY CITY
+• Search any city in the world
+• Live weather forecast for your travel dates, or last year's weather for trips further ahead
+• Rain on Thursday? The umbrella is already on your packing list. Cold nights? A warm jacket is added.
+
+★ ONE CATEGORY AT A TIME (ADHD-FRIENDLY)
+• Focus mode shows one small list at a time: documents, clothes, toiletries, electronics, medicine
+• Big tick boxes, clear progress and a calm design, so packing never feels overwhelming
+• Made with busy, easily distracted minds in mind, including people with ADHD
 
 ★ MADE FOR REAL PACKING
 • Swipe left to delete, swipe right to mark "often forgotten"
-• Change quantities with + / −
+• Change quantities with + and −
 • Undo for every delete
 • Add your own items. They carry over to your next trip
 • Hide packed items in the full list
 
-★ ALL YOUR TRIPS
-Plan several trips at once and see how far along each one is.
+★ ALL YOUR TRIPS IN ONE PLACE
+Plan several trips at once and see how far along you are with each suitcase.
 
-★ REMINDERS
+★ PACKING REMINDERS
 Get a reminder a week, 3 days or the night before you leave, at the time you choose, showing how much is left to pack.
 
-★ SHARE WITH YOUR TRAVEL PARTNER
-Send your list as text to any chat, or save it as an image.
+★ SHARE YOUR LIST
+Send your packing checklist as text to your travel partner or family, or save it as an image.
 
 ★ PRIVATE BY DESIGN
-No account. No ads. No tracking. Your trips stay on your phone.
+No account. No ads. No tracking. Your trips and packing lists stay on your phone.
+
+PackGo is the simple travel checklist and luggage organizer for holidays, vacations, weekend getaways, family trips and work travel.
 
 Weather data by Open-Meteo.
 
@@ -57,7 +68,7 @@ https://xinrongsongxx.github.io/packgo/privacy.html
 ## Graphics (in this folder)
 - App icon: icon-512.png (512 × 512)
 - Feature graphic: feature-graphic-1024x500.png
-- Phone screenshots: 1-home.png, 2-focus.png, 3-full.png, 4-plan.png (1000 × 2000)
+- Phone screenshots (1080 × 1920, with headlines): 1-home.png, 2-weather.png, 3-focus.png, 4-every-trip.png, 5-private.png
 
 ---
 
